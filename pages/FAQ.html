@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- navbar  -->
+    <header class="position-relative">
+        
+      <nav class="navbar navbar-expand-lg navbar-dark navbar-custom py-3 shadow-sm">
+        <div class="container-fluid px-4">
+          <a href="../index.html" class="navbar-brand logo-text fw-bold d-flex align-items-center gap-2 m-0" >
+            <img src="/assests/02_logo_transparent_500x500-1.png" alt="logo" width="100" height="100" class="d-inline-block align-top rounded-circle border border-gold">
+            <span>Falsafa Fargha</span>
+        </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#falsafaNavbar" aria-controls="falsafaNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="falsafaNavbar">
+                
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center nav-links-list">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link mx-2 active-nav">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link mx-2">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="roadmap.html" class="nav-link mx-2">Roadmap</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle text-gold" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark border-gold shadow-lg" aria-labelledby="coursesDropdown">
+                            <li><a class="dropdown-item py-2" href="courses.html#slide-1">Automation Track</a></li>
+                            <li><a class="dropdown-item py-2" href="courses.html#slide-2">Python Backend</a></li>
+                            <li><hr class="dropdown-divider border-secondary"></li>
+                            <li><a class="dropdown-item py-2 text-warning" href="courses.html">All Blueprints</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="FAQ.html" class="nav-link mx-2">FAQ</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-3 mt-3 mt-lg-0">
+                    
+                    <form class="d-flex position-relative m-0" role="search" onsubmit="event.preventDefault();">
+                        <input class="form-control bg-transparent text-white border-secondary nav-search-input pe-5 py-2" type="search" placeholder="Search paths..." aria-label="Search">
+                        <button class="btn search-inside-btn position-absolute top-50 end-0 translate-middle-y text-gold border-0" type="submit">
+                            🔍
+                        </button>
+                    </form>
+
+                    <a href="signup.html" class="btn-pill text-center text-nowrap">Sign Up</a>
+                </div>
+
+            </div>
+        </div>
+      </nav>
+
+        <section class="page-hero text-center py-5">
+            <h1 class="text-gold">Frequently Asked Questions</h1>
+            <p class="text-ash">Everything you need to know before you start</p>
+          </section>
+        
+          <section class="faq-section py-5">
+            <div class="container">
+              <div class="faq-list mx-auto" style="max-width: 720px;">
+        
+                <!-- Repeat this block for each question -->
+                <div class="faq-item mb-3">
+                  <button class="faq-question w-100 text-start d-flex justify-content-between align-items-center">
+                    <span>Are the courses free?</span>
+                    <span class="faq-icon">+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p class="text-ash">Yes — all foundational tracks are free. Advanced content may require enrollment.</p>
+                  </div>
+                </div>
+        
+                <div class="faq-item mb-3">
+                  <button class="faq-question w-100 text-start d-flex justify-content-between align-items-center">
+                    <span>What level do I need to start?</span>
+                    <span class="faq-icon">+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p class="text-ash">Absolute beginners are welcome. We start from zero.</p>
+                  </div>
+                </div>
+        
+                <div class="faq-item mb-3">
+                  <button class="faq-question w-100 text-start d-flex justify-content-between align-items-center">
+                    <span>How long does each track take?</span>
+                    <span class="faq-icon">+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p class="text-ash">Tracks range from 2 to 10 weeks depending on depth.</p>
+                  </div>
+                </div>
+        
+                <div class="faq-item mb-3">
+                  <button class="faq-question w-100 text-start d-flex justify-content-between align-items-center">
+                    <span>Will I get a certificate?</span>
+                    <span class="faq-icon">+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p class="text-ash">Completion certificates are issued for all finished tracks.</p>
+                  </div>
+                </div>
+        
+                <div class="faq-item mb-3">
+                  <button class="faq-question w-100 text-start d-flex justify-content-between align-items-center">
+                    <span>Can I study at my own pace?</span>
+                    <span class="faq-icon">+</span>
+                  </button>
+                  <div class="faq-answer">
+                    <p class="text-ash">100% self-paced. Study whenever, wherever you want.</p>
+                  </div>
+                </div>
+        
+              </div>
+            </div>
+          </section>        
+
+       <!-- Page footer -->
+    <footer class="footer-custom py-4 text-center border-top">
+      <p class="m-0">All Rights Reserved © Falsafa Fargha 2026</p>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/app.js"></script>
+</body>

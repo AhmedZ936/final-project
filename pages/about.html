@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- navbar  -->
+    <header class="position-relative">
+        
+      <nav class="navbar navbar-expand-lg navbar-dark navbar-custom py-3 shadow-sm">
+        <div class="container-fluid px-4">
+          <a href="../index.html" class="navbar-brand logo-text fw-bold d-flex align-items-center gap-2 m-0" >
+            <img src="/assests/02_logo_transparent_500x500-1.png" alt="logo" width="100" height="100" class="d-inline-block align-top rounded-circle border border-gold">
+            <span>Falsafa Fargha</span>
+        </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#falsafaNavbar" aria-controls="falsafaNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="falsafaNavbar">
+                
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-lg-center nav-links-list">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link mx-2 active-nav">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link mx-2">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="roadmap.html" class="nav-link mx-2">Roadmap</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown mx-2">
+                        <a class="nav-link dropdown-toggle text-gold" href="#" id="coursesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Courses
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark border-gold shadow-lg" aria-labelledby="coursesDropdown">
+                            <li><a class="dropdown-item py-2" href="courses.html#slide-1">Automation Track</a></li>
+                            <li><a class="dropdown-item py-2" href="courses.html#slide-2">Python Backend</a></li>
+                            <li><hr class="dropdown-divider border-secondary"></li>
+                            <li><a class="dropdown-item py-2 text-warning" href="courses.html">All Blueprints</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="FAQ.html" class="nav-link mx-2">FAQ</a>
+                    </li>
+                </ul>
+
+                <div class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-3 mt-3 mt-lg-0">
+                    
+                    <form class="d-flex position-relative m-0" role="search" onsubmit="event.preventDefault();">
+                        <input class="form-control bg-transparent text-white border-secondary nav-search-input pe-5 py-2" type="search" placeholder="Search paths..." aria-label="Search">
+                        <button class="btn search-inside-btn position-absolute top-50 end-0 translate-middle-y text-gold border-0" type="submit">
+                            🔍
+                        </button>
+                    </form>
+
+                    <a href="signup.html" class="btn-pill text-center text-nowrap">Sign Up</a>
+                </div>
+
+            </div>
+        </div>
+      </nav>
+  
+    <!-- Page Hero -->
+    <section class="page-hero text-center py-5">
+      <h1 class="text-gold">About Falsafa Fargha</h1>
+      <p class="text-ash">Where philosophy meets technology</p>
+    </section>
+  
+    <!-- Mission -->
+    <section class="mission-section py-5">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-center gap-5">
+          <div class="mission-text flex-grow-1">
+            <h2 class="text-gold mb-4">Our Mission</h2>
+            <p class="text-ash">We believe most tech education is surface-level...
+              <strong>Falsafa Fargha</strong> is an unconventional tech academy built to strip away the superficial noise of modern software education. We reject surface-level syntax memorization and focus entirely on core logical frameworks, deep structural design, and absolute engineering mastery. By treating coding not just as a tool, but as a philosophy of building, we train engineers to master the architectural <em>why</em> behind high-performance, real-world systems.
+            </p>
+          </div>
+          <div class="mission-visual">
+            <!-- decorative box or image placeholder -->
+            <div class="mission-img-placeholder">
+              <img src="../assests/02_logo_transparent_500x500-1.png" alt="Our Logo" class="img-fluid border border-gold rounded">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Creator Card -->
+    <section class="creator-section py-5">
+      <div class="container text-center">
+        <h2 class="text-gold mb-5">The Mind Behind It</h2>
+        <div class="creator-card mx-auto p-4">
+          <div class="creator-avatar mb-3b overflow-hidden">
+            <img src="../assests/founder avater.jpg" alt="Ahmed El-amir" class="w-100 h-100 object-fit-cover">
+          </div>  <!-- first letter or image -->
+          <h4 class="text-gold">Ahmed — El-amir</h4>
+          <p class="text-ash mt-2">Automation Engineer · Philosopher · Builder</p>
+          <p class="text-ash mt-3">
+            Driven by a fascination with complex architectural systems and deep conceptual logic, Ahmed engineered <strong>Falsafa Fargha</strong> to strip away the superficial noise of modern tech education. He focuses on building independent, highly optimized digital pipelines, specializing in workflow automation, robust Python backend frameworks, and production-grade AI engineering
+          </p>
+        </div>
+      </div>
+    </section>
+  <!-- Page footer -->
+    <footer class="footer-custom py-4 text-center border-top">
+        <p class="m-0">All Rights Reserved © Falsafa Fargha 2026</p>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/app.js"></script>
+  </body>
+</html>
